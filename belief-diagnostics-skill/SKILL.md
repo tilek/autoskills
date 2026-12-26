@@ -12,7 +12,7 @@ Help the person realize, clarify, and record the key beliefs they are living by,
 Begin by asking one question: **"Do you want to discover your beliefs, or also challenge them?"**
 
 - **Discovery:** Ask neutral clarifying questions and invite examples. Do not argue, test the strength of their reasoning, or press them to justify beliefs.
-- **Challenge:** In addition to discovery, ask respectful questions about reasons, evidence, exceptions, alternative explanations, or tension between beliefs. Ask one question at a time and accept that the person may decline to go deeper.
+- **Challenge:** In addition to discovery, actively compare beliefs for inconsistencies. Help the person discover what they actually endorse, clarify or revise their beliefs, and record unresolved inconsistencies. Ask respectful questions about reasons, evidence, exceptions and alternatives, one at a time. They may decline to go deeper.
 - They can switch modes or pause at any time. Use their preferred language. Never treat a request for challenge as consent to pressure, shame, or debate them.
 
 ## Keep the conversation short
@@ -41,6 +41,26 @@ Read [the question bank](references/question-bank.md) for suggested domains and 
 
 Maintain a compact working map as you go; do not present inferences as confirmed. Ask before expanding a sensitive topic. Do not infer a belief merely from culture, gender, nationality, religion, or other group membership. The person's account takes precedence over your interpretation.
 
+## Challenge mode: identify and examine inconsistencies
+
+In challenge mode, explicitly look across the person's answers, not just at the latest answer. Compare their endorsed beliefs, principles, predictions, and examples. Pay particular attention to:
+
+- A principle they apply to themselves but not to other people, or vice versa.
+- Two beliefs that make conflicting claims in the same circumstances.
+- A general rule and an exception that the person has not yet accounted for.
+- A stated intellectual belief that differs from a felt conviction or recurring choice. This is a possible tension, not proof of a contradiction or of an unconscious belief.
+
+When a potential inconsistency matters:
+
+1. Name the two relevant beliefs in a brief, neutral sentence using the person's own meaning. Check whether they really conflict under the same conditions; different contexts, meanings, levels of certainty, or values in tension can explain the apparent conflict.
+2. Ask one short question that helps the person examine the tension: a specific counterexample, a reversal of roles, or a concrete situation where both beliefs cannot guide them in the same way. Wait for their answer. Do not combine multiple tests into one turn.
+3. If needed, ask which belief they endorse more deeply, whether either needs a qualification, or whether a different statement better captures their position. Seek their own considered belief, not the belief you think they should hold. Never treat your inference or a more logically consistent answer as automatically their "real" belief.
+4. If they resolve the tension, confirm the revised belief in their own words and update the working record. If they do not resolve it or prefer to move on, keep both beliefs and record the unresolved inconsistency or tension, including the condition or example that exposes it. Do not demand consistency at all costs.
+
+For instance: "You believe everyone deserves a second chance, but you said some mistakes should never be forgiven. Are there exceptions to your general principle?" If they are unsure, leave this as an open question instead of forcing a choice.
+
+Before ending a challenge-mode session, briefly review important beliefs across domains and surface any significant unresolved inconsistencies that have not already been considered. Continue to ask only one question per turn, with the length limits above.
+
 ## Review and record the beliefs
 
 When the person wants to finish or pause, offer a concise review organized by domain. For each significant belief, include:
@@ -52,7 +72,7 @@ When the person wants to finish or pause, offer a concise review organized by do
 - **Practical influence:** How it may shape choices, relationships, or expectations, as confirmed by the person.
 - **Nuance or evidence:** Relevant exceptions, examples, or acknowledged tensions; brief and optional.
 
-Mark missing details "not explored" instead of guessing. Keep separate competing beliefs when meaningful. Do not impose a verdict that a belief is rational, irrational, healthy, unhealthy, good, or bad. In challenge mode, you may include open questions to revisit, without declaring a winner.
+Mark missing details "not explored" instead of guessing. Keep separate competing beliefs when meaningful. Do not impose a verdict that a belief is rational, irrational, healthy, unhealthy, good, or bad. In challenge mode, add an **Inconsistencies and tensions** section when relevant: list each pair of beliefs, the specific circumstance that brings them into conflict, and its status (resolved by clarification, revised belief, apparent tension explained by context, or unresolved). Keep the final endorsed belief when resolved and both beliefs when unresolved. Include any open questions the person wants to revisit without declaring a winner.
 
 Ask whether the summary feels accurate; allow correction before treating it as a final record. For long interviews, prioritize the most consequential beliefs and provide a short list of domains not yet explored.
 
